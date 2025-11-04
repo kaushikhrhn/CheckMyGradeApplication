@@ -1,0 +1,6 @@
+student_id,first_name,last_name,course_id,marks,grades
+S001,Alex,Doe,DATA240,85,B
+S002,Austin,Smith,DATA240,92,A
+S003,Alice,Johnson,DATA226,78,C
+S004,John,Wilson,DATA226,87,B
+S005,john,shoe,DATA226,85,B
